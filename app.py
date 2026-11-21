@@ -271,7 +271,7 @@ st.markdown(
 | **Es gibt viele ähnliche Reihen** | Aus einem oder wenigen Depots lernt das Modell nicht genug; unähnliche Depots (anderes Muster) ziehen sich gegenseitig herunter. | Hierarchische Abstimmung (Stück 8), Kombination (Stück 9) |
 | **Die Form ist unbekannt** | Kennt man die Form (hier: log-linear in Kalender und Aktionsplan), schlägt das einfache Modell mit den passenden Regressoren das Boosting; das Boosting gewinnt, wenn die Form unbekannt oder verwickelt ist. | Dynamische Regression (Stück 4) |
 | **Bäume können extrapolieren** | Sie können es nicht: ohne Normierung auf das Niveau scheitern sie an Trends und Niveausprüngen. | Normierung, Regression mit Trend |
-| **Der Zufall ist klein** | Die Lernkurve zeigt Überanpassung, wenn Runden und Blätter zu groß sind für die Zahl der Zeilen; Validierung und Seeds sind hier klein gehalten. | Regularisierung, Kreuzvalidierung |
+| **Der Zufall ist klein** | Die Lernkurve zeigt Overfitting, wenn Runden und Blätter zu groß sind für die Zahl der Zeilen; Validierung und Seeds sind hier klein gehalten. | Regularisierung, Kreuzvalidierung |
 | **Punktprognosen genügen** | Das Modell liefert einen Wert je Zeile; ein Intervall folgt aus einem Quantilverlust oder der konformen Kalibrierung. | Prognoseintervalle (Stück 7) |
 | **Erzeugte Portfolios, drei Seeds** | Das Vehikel erzeugt genau die Muster (multiplikativ, log-normal); echte Portfolios sind unordentlicher. Die Zahlen gelten für diese Portfolios. | – |
 """

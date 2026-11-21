@@ -62,7 +62,7 @@ Die Preset-Zeilen sind **Einzelportfolios** (Seed 3); belastbar sind die Zeilen 
 | **Es gibt viele ähnliche Reihen** | Aus einem oder wenigen Depots lernt das Modell nicht genug; unähnliche Depots ziehen sich gegenseitig herunter. | Hierarchische Abstimmung (Stück 8), Kombination (Stück 9) |
 | **Die Form ist unbekannt** | Kennt man die Form, schlägt das einfache Modell mit den passenden Regressoren das Boosting; das Boosting gewinnt bei unbekannter oder verwickelter Form und bei kurzen Historien. | Dynamische Regression (Stück 4) |
 | **Bäume können extrapolieren** | Sie können es nicht: ohne Normierung auf das Niveau scheitern sie an Trends. | Normierung, Regression mit Trend |
-| **Der Zufall ist klein** | Überanpassung bei zu vielen Runden und Blättern; hier nur mit einer Validierung und drei Seeds geprüft, keine Kreuzvalidierung, keine Abstimmung der Parameter. | Regularisierung, Suche |
+| **Der Zufall ist klein** | Overfitting bei zu vielen Runden und Blättern; hier nur mit einer Validierung und drei Seeds geprüft, keine Kreuzvalidierung, keine Abstimmung der Parameter. | Regularisierung, Suche |
 | **Punktprognosen genügen** | Das Modell liefert einen Wert je Zeile. | Prognoseintervalle (Stück 7) |
 | **Erzeugte Portfolios, drei Seeds** | Das Vehikel erzeugt genau die Muster (multiplikativ, log-normal, Aktionen 50 % Zuschlag); echte Portfolios sind unordentlicher. Die Zahlen gelten für diese Portfolios. | – |
 
