@@ -6,7 +6,7 @@ Sechstes Stück der **Zeitreihen-Prognose-Linie** der "Konzepte"-Reihe im Portfo
 Die fünf weiteren Stücke der Linie (Prognoseintervalle, Hierarchische Abstimmung, Kombination, Prognose → Bestand, ein vortrainiertes Netz) sind inzwischen gebaut.
 
 Bisher bekam **jedes Depot sein eigenes Modell**. Ein **globales Modell** dreht das um: **ein** Gradient-Boosting-Modell lernt aus den Lags, dem Kalender und dem Aktionsplan **aller Depots gemeinsam** und prognostiziert jedes einzelne. Die Demo zeigt auf einem **Portfolio von Depots** (dieselben Tagesaufträge wie in den Vorgängern, jetzt mit eigenen Parametern je Depot), was das bringt und wann nicht:
-welche Merkmale zählen, **wie viele Depots** das Modell braucht, wie es einem **neuen Depot mit kurzer Historie** hilft und wo Bäume an **Trends** scheitern. Die Baumbibliothek ist selbst geschrieben (numpy, der Histogramm-Kern aus dem [LightGBM-Stück](https://github.com/sebastian-hanisch/lightgbm-demo)) und im Test gegen `sklearn` geprüft.
+welche Merkmale zählen, **wie viele Depots** das Modell braucht, wie es einem **neuen Depot mit kurzer Historie** hilft und wo Bäume an **Trends** scheitern. Die Baumbibliothek ist ohne Fremdpaket geschrieben (numpy, der Histogramm-Kern aus dem [LightGBM-Stück](https://github.com/sebastian-hanisch/lightgbm-demo)) und im Test gegen `sklearn` geprüft.
 
 **Bezug zu OR:** wer hunderte Depots, Filialen oder Artikel prognostiziert, kann nicht hunderte Modelle pflegen – und braucht eine Prognose für Neuzugänge ohne Historie.
 
